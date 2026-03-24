@@ -9,13 +9,13 @@ Aqui temos uma variável inteira x e uma variável de ponto flutuante y.
 int main() {
     int x = 5;
     float y = 5.0;
-    char c =  'z';
+    char c =  'd';
 
 
     printf("x == y: %d\n", x == y);
     printf("x != y: %d\n", x != y);
 
-    printf("X é >=c: %d\n", x >= c);
+    printf("X é >= c: %d\n", x >= c);
     printf("O valor ASCII de %c é %d: \n", c, c);
 
     return 0;

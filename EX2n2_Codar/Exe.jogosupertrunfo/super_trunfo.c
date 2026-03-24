@@ -138,16 +138,8 @@ int vDensidade = (densidadePopulacional < Densidade_Populacional);
 int vPibPerCapita = (pibPercapita > Pib_Percapita);
 int vSuperPoder = (superpoder > superpoder_c2);
 
-/*
-if (populacao > Populacao_c2)
-{
-    
-    printf("Carta1:",populacao, "%u\n");
-} else {
-    printf("Carta2:",Populacao_c2, "%u\n");
-}
+ 
 
-*/
 
 printf("Populacao: Carta %d venceu (%d)\n", vPopulacao ? 1 : 2, vPopulacao);
 printf("Area: Carta %d venceu (%d)\n", vArea ? 1 : 2, vArea);
@@ -157,8 +149,24 @@ printf("Densidade Populacional: Carta %d venceu (%d)\n", vDensidade ? 1 : 2, vDe
 printf("PIB per Capita: Carta %d venceu (%d)\n", vPibPerCapita ? 1 : 2, vPibPerCapita);
 printf("Super Poder: Carta %d venceu (%d)\n", vSuperPoder ? 1 : 2, vSuperPoder);
 
+// Compara o atributo escolhido: População.
 
-     
+float valor1 = (float)populacao;
+    float valor2 = (float)Populacao_c2;
+
+    printf("\nComparacao de cartas (Atributo: Populacao):\n\n");
+    printf("Carta 1 - %s (%c): %.0f\n", nomedaCidade, estado, valor1);
+    printf("Carta 2 - %s (%c): %.0f\n\n", Nome_daCidade, Estado_c2, valor2);
+
+    if (valor1 > valor2) {
+        printf("Resultado: Carta 1 (%s) venceu!", nomedaCidade);
+    } else if (valor2 > valor1) {
+        printf("Resultado: Carta 2 (%s) venceu!", Nome_daCidade);
+    } else {
+        printf("Resultado: Empate!\n");
+    }
+
+
 
     return 0;
 }
